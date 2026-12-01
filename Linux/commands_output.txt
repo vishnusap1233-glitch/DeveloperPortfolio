@@ -1,0 +1,90 @@
+# Linux Command Outputs
+
+## 1. List Home Directory Contents
+
+**Command:**
+```bash
+ls -la ~
+```
+
+**Output:**
+```text
+total 92
+drwxr-x--- 19 bishnu bishnu 4096 Nov  1 09:18 .
+drwxr-xr-x  3 root   root   4096 Oct 29 18:45 ..
+-rw-------  1 bishnu bishnu 1205 Nov 15 16:36 .bash_history
+-rw-r--r--  1 bishnu bishnu  220 Feb 13  2026 .bash_logout
+-rw-r--r--  1 bishnu bishnu 3771 Feb 13  2026 .bashrc
+drwx------ 12 bishnu bishnu 4096 Oct 29 19:05 .cache
+drwx------ 16 bishnu bishnu 4096 Nov  1 09:18 .config
+drwx------  2 bishnu bishnu 4096 Nov 21 16:47 .gnupg
+drwx------  4 bishnu bishnu 4096 Oct 29 19:03 .local
+-rw-r--r--  1 bishnu bishnu  807 Feb 13  2026 .profile
+drwx------  2 bishnu bishnu 4096 Nov  1 09:02 .ssh
+drwxr-xr-x  2 bishnu bishnu 4096 Oct 29 19:03 Desktop
+drwxr-xr-x  2 bishnu bishnu 4096 Oct 29 19:03 Documents
+drwxr-xr-x  7 bishnu bishnu 4096 Oct 29 22:23 Downloads
+drwxr-xr-x  2 bishnu bishnu 4096 Oct 29 19:03 Music
+drwxr-xr-x  2 bishnu bishnu 4096 Oct 29 19:03 Pictures
+drwxr-xr-x  2 bishnu bishnu 4096 Oct 29 19:03 Public
+drwxr-xr-x  2 bishnu bishnu 4096 Oct 29 19:03 Templates
+drwxrwxr-x  3 bishnu bishnu 4096 Nov  1 09:21 Test
+drwxrwxr-x  6 bishnu bishnu 4096 Oct 30 09:37 cse103_backups
+drwxrwxr-x  4 bishnu bishnu 4096 Oct 29 19:23 cse103_lab
+drwx------  6 bishnu bishnu 4096 Nov  1 09:16 snap
+```
+
+## 2. Display Running Processes
+
+**Command:**
+```bash
+ps aux | head -10
+```
+
+**Output:**
+```text
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.2  0.6  25628 16844 ?        Ss   21:33   0:03 /usr/lib/systemd/systemd --switched-root --system --deserialize=57 splash
+root           2  0.0  0.0      0     0 ?        S    21:33   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        I<   21:33   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   21:33   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   21:33   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   21:33   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   21:33   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   21:33   0:00 [kworker/R-netns]
+root          10  0.0  0.0      0     0 ?        I<   21:33   0:00 [kworker/0:0H-kblockd]
+```
+
+## 3. Display Disk Space Usage
+
+**Command:**
+```bash
+df -h
+```
+
+**Output:**
+```text
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           486M  2.3M  483M   1% /run
+/dev/sda2        20G  9.6G  9.0G  52% /
+tmpfs           1.2G     0  1.2G   0% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.2G  8.0K  1.2G   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           243M  108K  243M   1% /run/user/1000
+/dev/sr0        6.1G  6.1G     0 100% /run/media/bishnu/Ubuntu 26.04.1 LTS amd64
+```
+
+## 4. Display Memory Usage
+
+**Command:**
+```bash
+free -h
+```
+
+**Output:**
+```text
+               total        used        free      shared  buff/cache   available
+Mem:           2.4Gi       1.3Gi       195Mi        18Mi       1.1Gi       1.1Gi
+Swap:          2.7Gi       628Ki       2.7Gi
+```
