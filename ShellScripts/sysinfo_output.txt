@@ -1,0 +1,26 @@
+==========================================
+       SYSTEM INFORMATION REPORT
+==========================================
+Name: Bishnu Prasad Sapkota
+Roll Number: 2601010297
+Date: Fri Dec  4 04:01:25 AM IST 2026
+
+CPU INFORMATION
+------------------------------------------
+CPU Model:                               AMD Ryzen 5 5600H with Radeon Graphics
+CPU Cores:                                   2
+
+MEMORY INFORMATION
+------------------------------------------
+Total Memory: 2.4Gi
+Used Memory: 1.2Gi
+
+TOP 3 PROCESSES BY CPU USAGE
+------------------------------------------
+   7349 ps               100
+   2893 gnome-shell      2.8
+   1219 snapd            1.7
+
+==========================================
+Report generated successfully.
+==========================================
