@@ -31,8 +31,6 @@ A REST API is a way for different software applications to communicate with each
 - **200 OK:** Indicates that the request was successful and the server returned the requested data.
 - **404 Not Found:** Indicates that the requested resource or URL could not be found on the server.
 
-The API requests returned the expected data successfully.
-
 ## 5. jq Filter Explanation
 
 The following jq filter was used to extract specific information from the GitHub profile JSON file:
